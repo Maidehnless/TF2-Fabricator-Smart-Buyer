@@ -1,10 +1,10 @@
 {
   "schema": "maidehnless.tf2.killstreak_priority.v1",
-  "generatedAtUTC": "2026-12-20T22:07:03.793Z",
+  "generatedAtUTC": "2026-12-21T01:01:38.589Z",
   "currency": "USD",
   "scannerVersion": "1.2",
   "totalNames": 550,
-  "pricedCount": 517,
+  "pricedCount": 518,
   "priority": {
     "regular": [
       "Killstreak Bonesaw",
@@ -52,6 +52,7 @@
       "Killstreak Spy-Cicle",
       "Killstreak Rainblower",
       "Killstreak Flare Gun",
+      "Killstreak Wrench",
       "Killstreak Huo-Long Heater",
       "Killstreak Rescue Ranger",
       "Killstreak Fists of Steel",
@@ -87,7 +88,6 @@
       "Killstreak Stickybomb Launcher",
       "Killstreak Freedom Staff",
       "Killstreak Huntsman",
-      "Killstreak Wrench",
       "Killstreak Classic",
       "Killstreak Machina",
       "Killstreak Manmelter",
@@ -193,12 +193,13 @@
       "Festivized Killstreak Scorch Shot",
       "Festivized Killstreak Kritzkrieg",
       "Festivized Killstreak Quick-Fix",
+      "Festivized Killstreak Huntsman",
       "Festivized Killstreak Family Business",
       "Festivized Killstreak SMG",
       "Festivized Killstreak Stickybomb Launcher",
       "Festivized Killstreak Shortstop",
-      "Festivized Killstreak Huntsman",
       "Festivized Killstreak Direct Hit",
+      "Festivized Killstreak Widowmaker",
       "Festivized Killstreak Scottish Resistance",
       "Festivized Killstreak Fire Axe",
       "Festivized Killstreak Scattergun",
@@ -206,9 +207,9 @@
       "Festivized Killstreak Three-Rune Blade",
       "Festivized Killstreak Medi Gun",
       "Festivized Killstreak Disciplinary Action",
+      "Festivized Killstreak Maul",
       "Festivized Killstreak Wrap Assassin",
       "Festivized Killstreak Tomislav",
-      "Festivized Killstreak Maul",
       "Festivized Killstreak Solemn Vow",
       "Festivized Killstreak Sydney Sleeper",
       "Festivized Killstreak Winger",
@@ -236,12 +237,13 @@
       "Festivized Killstreak Bushwacka",
       "Festivized Killstreak Eyelander",
       "Festivized Killstreak Phlogistinator",
+      "Festivized Killstreak L'Étranger",
       "Festivized Killstreak Loch-n-Load",
       "Festivized Killstreak Your Eternal Reward",
+      "Festivized Killstreak Quickiebomb Launcher",
       "Festivized Killstreak Vaccinator",
       "Festivized Killstreak AWPer Hand",
       "Festivized Killstreak Big Earner",
-      "Festivized Killstreak L'Étranger",
       "Festivized Killstreak Fortified Compound",
       "Festivized Killstreak Axtinguisher",
       "Festivized Killstreak Conscientious Objector",
@@ -249,8 +251,6 @@
       "Festivized Killstreak Escape Plan",
       "Festivized Killstreak Southern Hospitality",
       "Festivized Killstreak Homewrecker",
-      "Festivized Killstreak Widowmaker",
-      "Festivized Killstreak Quickiebomb Launcher",
       "Festivized Killstreak Back Scatter",
       "Festivized Killstreak Boston Basher",
       "Festivized Killstreak Nessie's Nine Iron",
@@ -291,7 +291,6 @@
       "Specialized Killstreak Quick-Fix",
       "Specialized Killstreak Manmelter",
       "Specialized Killstreak Fortified Compound",
-      "Specialized Killstreak Splendid Screen",
       "Specialized Killstreak Cow Mangler 5000",
       "Specialized Killstreak Direct Hit",
       "Specialized Killstreak Phlogistinator",
@@ -327,6 +326,7 @@
       "Specialized Killstreak Iron Bomber",
       "Specialized Killstreak Knife",
       "Specialized Killstreak Brass Beast",
+      "Specialized Killstreak Splendid Screen",
       "Specialized Killstreak Claidheamh Mòr",
       "Specialized Killstreak Half-Zatoichi",
       "Specialized Killstreak Gloves of Running Urgently",
@@ -375,6 +375,7 @@
       "Specialized Killstreak Beggar's Bazooka",
       "Specialized Killstreak Jag",
       "Specialized Killstreak Vaccinator",
+      "Specialized Killstreak Classic",
       "Specialized Killstreak Scottish Handshake",
       "Specialized Killstreak Rainblower",
       "Specialized Killstreak Holiday Punch",
@@ -411,14 +412,13 @@
       "Specialized Killstreak Killing Gloves of Boxing",
       "Specialized Killstreak Wrap Assassin",
       "Specialized Killstreak Postal Pummeler",
-      "Specialized Killstreak Classic",
       "Specialized Killstreak Pain Train",
       "Specialized Killstreak Fists of Steel",
+      "Specialized Killstreak Your Eternal Reward",
       "Specialized Killstreak Righteous Bison",
       "Specialized Killstreak Sun-on-a-Stick",
       "Specialized Killstreak Three-Rune Blade",
       "Specialized Killstreak Eviction Notice",
-      "Specialized Killstreak Your Eternal Reward",
       "Specialized Killstreak Blutsauger",
       "Specialized Killstreak Flying Guillotine",
       "Festivized Specialized Killstreak Ambassador",
@@ -522,6 +522,7 @@
       "Festivized Specialized Killstreak Three-Rune Blade",
       "Festivized Specialized Killstreak Nessie's Nine Iron",
       "Festivized Specialized Killstreak Baby Face's Blaster",
+      "Festivized Specialized Killstreak Atomizer",
       "Festivized Specialized Killstreak Wanga Prick",
       "Festivized Specialized Killstreak Cow Mangler 5000",
       "Festivized Specialized Killstreak Quickiebomb Launcher",
@@ -544,7 +545,6 @@
       "Festivized Specialized Killstreak Tide Turner",
       "Festivized Specialized Killstreak Half-Zatoichi",
       "Festivized Specialized Killstreak Gunslinger",
-      "Festivized Specialized Killstreak Atomizer",
       "Festivized Specialized Killstreak Flying Guillotine",
       "Festivized Specialized Killstreak Mantreads",
       "Festivized Specialized Killstreak Splendid Screen",
@@ -1920,7 +1920,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:58:41.397Z",
+      "checkedAtUTC": "2026-12-21T00:53:15.746Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -1928,7 +1928,7 @@
         "checkedAtUTC": "2026-10-26T23:09:12.571Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:58:41.397Z"
+      "lastAttemptAtUTC": "2026-12-21T00:53:15.746Z"
     },
     {
       "name": "Killstreak Brass Beast",
@@ -2028,7 +2028,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:57:36.970Z",
+      "checkedAtUTC": "2026-12-21T00:52:10.703Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2036,7 +2036,7 @@
         "checkedAtUTC": "2026-10-26T23:09:34.510Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:57:36.970Z"
+      "lastAttemptAtUTC": "2026-12-21T00:52:10.703Z"
     },
     {
       "name": "Killstreak Bonesaw",
@@ -2046,7 +2046,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:58:30.401Z",
+      "checkedAtUTC": "2026-12-21T00:53:04.776Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2054,17 +2054,17 @@
         "checkedAtUTC": "2026-10-26T23:09:39.058Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:58:30.401Z"
+      "lastAttemptAtUTC": "2026-12-21T00:53:04.776Z"
     },
     {
       "name": "Killstreak Wrench",
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Killstreak%20Wrench",
       "status": "priced",
-      "price": 0.52,
-      "displayPrice": "US$ 0.52",
+      "price": 0.48,
+      "displayPrice": "US$ 0.48",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:09:02.398Z",
+      "checkedAtUTC": "2026-12-21T00:54:51.028Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2072,7 +2072,7 @@
         "checkedAtUTC": "2026-10-26T23:09:43.582Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:09:02.398Z"
+      "lastAttemptAtUTC": "2026-12-21T00:54:51.028Z"
     },
     {
       "name": "Killstreak Shovel",
@@ -2082,7 +2082,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:57:58.696Z",
+      "checkedAtUTC": "2026-12-21T00:52:31.717Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2090,7 +2090,7 @@
         "checkedAtUTC": "2026-10-26T23:09:48.382Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:57:58.696Z"
+      "lastAttemptAtUTC": "2026-12-21T00:52:31.717Z"
     },
     {
       "name": "Killstreak Disciplinary Action",
@@ -2298,7 +2298,7 @@
       "price": 0.47,
       "displayPrice": "US$ 0.47",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:11:23.450Z",
+      "checkedAtUTC": "2026-12-21T00:57:09.803Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2306,7 +2306,7 @@
         "checkedAtUTC": "2026-10-26T23:06:20.991Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:11:23.450Z"
+      "lastAttemptAtUTC": "2026-12-21T00:57:09.803Z"
     },
     {
       "name": "Killstreak Homewrecker",
@@ -2316,7 +2316,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:58:19.765Z",
+      "checkedAtUTC": "2026-12-21T00:52:53.684Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2324,7 +2324,7 @@
         "checkedAtUTC": "2026-10-26T23:10:41.992Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:58:19.765Z"
+      "lastAttemptAtUTC": "2026-12-21T00:52:53.684Z"
     },
     {
       "name": "Killstreak Gloves of Running Urgently",
@@ -2388,7 +2388,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:56:43.473Z",
+      "checkedAtUTC": "2026-12-21T00:51:16.272Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2396,7 +2396,7 @@
         "checkedAtUTC": "2026-10-26T23:06:02.659Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:56:43.473Z"
+      "lastAttemptAtUTC": "2026-12-21T00:51:16.272Z"
     },
     {
       "name": "Killstreak Baby Face's Blaster",
@@ -2496,7 +2496,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:58:09.388Z",
+      "checkedAtUTC": "2026-12-21T00:52:42.629Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2504,7 +2504,7 @@
         "checkedAtUTC": "2026-10-26T23:11:22.339Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:58:09.388Z"
+      "lastAttemptAtUTC": "2026-12-21T00:52:42.629Z"
     },
     {
       "name": "Killstreak Syringe Gun",
@@ -2766,7 +2766,7 @@
       "price": 0.47,
       "displayPrice": "US$ 0.47",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:11:34.418Z",
+      "checkedAtUTC": "2026-12-21T00:57:20.311Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2774,7 +2774,7 @@
         "checkedAtUTC": "2026-10-26T23:12:29.588Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:11:34.418Z"
+      "lastAttemptAtUTC": "2026-12-21T00:57:20.311Z"
     },
     {
       "name": "Killstreak Enforcer",
@@ -2964,7 +2964,7 @@
       "price": 0.43,
       "displayPrice": "US$ 0.43",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:57:47.984Z",
+      "checkedAtUTC": "2026-12-21T00:52:21.129Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -2972,7 +2972,7 @@
         "checkedAtUTC": "2026-10-26T23:13:09.843Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:57:47.984Z"
+      "lastAttemptAtUTC": "2026-12-21T00:52:21.129Z"
     },
     {
       "name": "Killstreak Wanga Prick",
@@ -3162,7 +3162,7 @@
       "price": 0.54,
       "displayPrice": "US$ 0.54",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:09:24.441Z",
+      "checkedAtUTC": "2026-12-21T00:55:12.310Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -3170,7 +3170,7 @@
         "checkedAtUTC": "2026-10-26T23:05:53.940Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:09:24.441Z"
+      "lastAttemptAtUTC": "2026-12-21T00:55:12.310Z"
     },
     {
       "name": "Killstreak Maul",
@@ -3537,10 +3537,10 @@
       "tier": "specialized",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Specialized%20Killstreak%20Your%20Eternal%20Reward",
       "status": "priced",
-      "price": 1.87,
-      "displayPrice": "US$ 1.87",
+      "price": 1.84,
+      "displayPrice": "US$ 1.84",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:12:17.399Z",
+      "checkedAtUTC": "2026-12-21T00:58:03.921Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -3548,7 +3548,7 @@
         "checkedAtUTC": "2026-10-26T23:15:20.946Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:12:17.399Z"
+      "lastAttemptAtUTC": "2026-12-21T00:58:03.921Z"
     },
     {
       "name": "Specialized Killstreak Tide Turner",
@@ -3702,7 +3702,7 @@
       "price": 1.54,
       "displayPrice": "US$ 1.54",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:57:15.731Z",
+      "checkedAtUTC": "2026-12-21T00:51:49.032Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -3710,7 +3710,7 @@
         "checkedAtUTC": "2026-10-26T23:16:00.992Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:57:15.731Z"
+      "lastAttemptAtUTC": "2026-12-21T00:51:49.032Z"
     },
     {
       "name": "Specialized Killstreak Shotgun",
@@ -3828,7 +3828,7 @@
       "price": 1.55,
       "displayPrice": "US$ 1.55",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:59:02.169Z",
+      "checkedAtUTC": "2026-12-21T00:53:36.400Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -3836,7 +3836,7 @@
         "checkedAtUTC": "2026-10-26T23:16:32.944Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:59:02.169Z"
+      "lastAttemptAtUTC": "2026-12-21T00:53:36.400Z"
     },
     {
       "name": "Specialized Killstreak Stickybomb Launcher",
@@ -3918,7 +3918,7 @@
       "price": 1.56,
       "displayPrice": "US$ 1.56",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:58:51.839Z",
+      "checkedAtUTC": "2026-12-21T00:53:25.999Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -3926,7 +3926,7 @@
         "checkedAtUTC": "2026-10-26T23:16:55.056Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:58:51.839Z"
+      "lastAttemptAtUTC": "2026-12-21T00:53:25.999Z"
     },
     {
       "name": "Specialized Killstreak Crusader's Crossbow",
@@ -4149,10 +4149,10 @@
       "tier": "specialized",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Specialized%20Killstreak%20Splendid%20Screen",
       "status": "priced",
-      "price": 1.57,
-      "displayPrice": "US$ 1.57",
+      "price": 1.62,
+      "displayPrice": "US$ 1.62",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-19T20:37:07.728Z",
+      "checkedAtUTC": "2026-12-21T00:51:05.993Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -4160,7 +4160,7 @@
         "checkedAtUTC": "2026-10-26T23:05:58.391Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-19T20:37:07.728Z"
+      "lastAttemptAtUTC": "2026-12-21T00:51:05.993Z"
     },
     {
       "name": "Specialized Killstreak Pretty Boy's Pocket Pistol",
@@ -4350,7 +4350,7 @@
       "price": 1.56,
       "displayPrice": "US$ 1.56",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:56:54.356Z",
+      "checkedAtUTC": "2026-12-21T00:51:26.961Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -4358,7 +4358,7 @@
         "checkedAtUTC": "2026-10-26T23:18:24.559Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:56:54.356Z"
+      "lastAttemptAtUTC": "2026-12-21T00:51:26.961Z"
     },
     {
       "name": "Specialized Killstreak Scotsman's Skullcutter",
@@ -4455,10 +4455,10 @@
       "tier": "specialized",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Specialized%20Killstreak%20Classic",
       "status": "priced",
-      "price": 1.8,
-      "displayPrice": "US$ 1.80",
+      "price": 1.69,
+      "displayPrice": "US$ 1.69",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:09:13.362Z",
+      "checkedAtUTC": "2026-12-21T00:55:01.803Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -4466,7 +4466,7 @@
         "checkedAtUTC": "2026-10-26T23:18:50.931Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:09:13.362Z"
+      "lastAttemptAtUTC": "2026-12-21T00:55:01.803Z"
     },
     {
       "name": "Specialized Killstreak Loose Cannon",
@@ -4548,7 +4548,7 @@
       "price": 1.55,
       "displayPrice": "US$ 1.55",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:57:04.606Z",
+      "checkedAtUTC": "2026-12-21T00:51:38.114Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -4556,7 +4556,7 @@
         "checkedAtUTC": "2026-10-26T23:19:08.520Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:57:04.606Z"
+      "lastAttemptAtUTC": "2026-12-21T00:51:38.114Z"
     },
     {
       "name": "Specialized Killstreak Quickiebomb Launcher",
@@ -4692,7 +4692,7 @@
       "price": 1.66,
       "displayPrice": "US$ 1.66",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:13:22.794Z",
+      "checkedAtUTC": "2026-12-21T00:59:09.262Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -4700,7 +4700,7 @@
         "checkedAtUTC": "2026-10-26T23:19:44.033Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:13:22.794Z"
+      "lastAttemptAtUTC": "2026-12-21T00:59:09.262Z"
     },
     {
       "name": "Specialized Killstreak SMG",
@@ -5070,7 +5070,7 @@
       "price": 1.62,
       "displayPrice": "US$ 1.62",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:09:35.499Z",
+      "checkedAtUTC": "2026-12-21T00:55:22.884Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -5078,7 +5078,7 @@
         "checkedAtUTC": "2026-10-26T23:21:15.068Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:09:35.499Z"
+      "lastAttemptAtUTC": "2026-12-21T00:55:22.884Z"
     },
     {
       "name": "Specialized Killstreak Eviction Notice",
@@ -5358,7 +5358,7 @@
       "price": 1.84,
       "displayPrice": "US$ 1.84",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:08:41.040Z",
+      "checkedAtUTC": "2026-12-21T00:54:30.324Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -5366,7 +5366,7 @@
         "checkedAtUTC": "2026-10-26T23:22:26.745Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:08:41.040Z"
+      "lastAttemptAtUTC": "2026-12-21T00:54:30.324Z"
     },
     {
       "name": "Specialized Killstreak Sun-on-a-Stick",
@@ -5502,7 +5502,7 @@
       "price": 1.55,
       "displayPrice": "US$ 1.55",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:59:12.485Z",
+      "checkedAtUTC": "2026-12-21T00:53:47.240Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -5510,7 +5510,7 @@
         "checkedAtUTC": "2026-10-26T23:23:02.537Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:59:12.485Z"
+      "lastAttemptAtUTC": "2026-12-21T00:53:47.240Z"
     },
     {
       "name": "Specialized Killstreak Enforcer",
@@ -5664,7 +5664,7 @@
       "price": 1.56,
       "displayPrice": "US$ 1.56",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-20T21:57:26.689Z",
+      "checkedAtUTC": "2026-12-21T00:51:59.912Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -5672,7 +5672,7 @@
         "checkedAtUTC": "2026-10-26T23:23:42.552Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-20T21:57:26.689Z"
+      "lastAttemptAtUTC": "2026-12-21T00:51:59.912Z"
     },
     {
       "name": "Specialized Killstreak Lollichop",
@@ -5952,7 +5952,7 @@
       "price": 11.77,
       "displayPrice": "US$ 11.77",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:08:51.915Z",
+      "checkedAtUTC": "2026-12-21T00:54:40.580Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -5960,7 +5960,7 @@
         "checkedAtUTC": "2026-10-26T23:24:41.079Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:08:51.915Z"
+      "lastAttemptAtUTC": "2026-12-21T00:54:40.580Z"
     },
     {
       "name": "Specialized Killstreak Batsaber",
@@ -6201,10 +6201,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Original",
       "status": "priced",
-      "price": 2.95,
-      "displayPrice": "US$ 2.95",
+      "price": 2.91,
+      "displayPrice": "US$ 2.91",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:13:11.580Z",
+      "checkedAtUTC": "2026-12-21T00:58:58.690Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -6212,7 +6212,7 @@
         "checkedAtUTC": "2026-10-26T23:25:44.029Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:13:11.580Z"
+      "lastAttemptAtUTC": "2026-12-21T00:58:58.690Z"
     },
     {
       "name": "Festivized Killstreak Phlogistinator",
@@ -6237,10 +6237,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20L'%C3%89tranger",
       "status": "priced",
-      "price": 4.28,
-      "displayPrice": "US$ 4.28",
+      "price": 3.74,
+      "displayPrice": "US$ 3.74",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:11:56.157Z",
+      "checkedAtUTC": "2026-12-21T00:57:42.010Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -6248,7 +6248,7 @@
         "checkedAtUTC": "2026-10-26T23:25:53.064Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:11:56.157Z"
+      "lastAttemptAtUTC": "2026-12-21T00:57:42.010Z"
     },
     {
       "name": "Festivized Killstreak Sharp Dresser",
@@ -6258,7 +6258,7 @@
       "price": 2.91,
       "displayPrice": "US$ 2.91",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T19:54:43.540Z",
+      "checkedAtUTC": "2026-12-21T00:53:57.829Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -6266,7 +6266,7 @@
         "checkedAtUTC": "2026-10-26T23:25:57.848Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T19:54:43.540Z"
+      "lastAttemptAtUTC": "2026-12-21T00:53:57.829Z"
     },
     {
       "name": "Festivized Killstreak Your Eternal Reward",
@@ -6302,7 +6302,7 @@
         "checkedAtUTC": "2026-10-26T18:56:07.045Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:14:57.954Z"
+      "lastAttemptAtUTC": "2026-12-21T01:00:44.365Z"
     },
     {
       "name": "Festivized Killstreak Iron Bomber",
@@ -6374,7 +6374,7 @@
         "checkedAtUTC": "2026-10-26T18:56:11.056Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:10:30.022Z"
+      "lastAttemptAtUTC": "2026-12-21T00:56:15.737Z"
     },
     {
       "name": "Festivized Killstreak Grenade Launcher",
@@ -6446,7 +6446,7 @@
         "checkedAtUTC": "2026-10-26T18:56:15.144Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:10:19.178Z"
+      "lastAttemptAtUTC": "2026-12-21T00:56:04.844Z"
     },
     {
       "name": "Festivized Killstreak Shotgun",
@@ -6500,7 +6500,7 @@
         "checkedAtUTC": "2026-10-26T18:56:19.092Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:09:46.465Z"
+      "lastAttemptAtUTC": "2026-12-21T00:55:33.794Z"
     },
     {
       "name": "Festivized Killstreak Degreaser",
@@ -6741,10 +6741,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Widowmaker",
       "status": "priced",
-      "price": 5.22,
-      "displayPrice": "US$ 5.22",
+      "price": 2.25,
+      "displayPrice": "US$ 2.25",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:08:30.741Z",
+      "checkedAtUTC": "2026-12-21T00:54:19.817Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -6752,7 +6752,7 @@
         "checkedAtUTC": "2026-10-26T23:27:30.978Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:08:30.741Z"
+      "lastAttemptAtUTC": "2026-12-21T00:54:19.817Z"
     },
     {
       "name": "Festivized Killstreak Scorch Shot",
@@ -6788,7 +6788,7 @@
         "checkedAtUTC": "2026-10-26T18:56:31.147Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:12:28.190Z"
+      "lastAttemptAtUTC": "2026-12-21T00:58:14.887Z"
     },
     {
       "name": "Festivized Killstreak Eureka Effect",
@@ -6896,7 +6896,7 @@
         "checkedAtUTC": "2026-10-26T18:56:35.202Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:14:47.452Z"
+      "lastAttemptAtUTC": "2026-12-21T01:00:34.079Z"
     },
     {
       "name": "Festivized Killstreak Rescue Ranger",
@@ -7004,7 +7004,7 @@
         "checkedAtUTC": "2026-10-26T18:56:39.156Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:13:54.658Z"
+      "lastAttemptAtUTC": "2026-12-21T00:59:41.334Z"
     },
     {
       "name": "Festivized Killstreak Cow Mangler 5000",
@@ -7050,7 +7050,7 @@
       "price": 4.32,
       "displayPrice": "US$ 4.32",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:09:57.635Z",
+      "checkedAtUTC": "2026-12-21T00:55:44.375Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7058,7 +7058,7 @@
         "checkedAtUTC": "2026-10-26T23:28:30.108Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:09:57.635Z"
+      "lastAttemptAtUTC": "2026-12-21T00:55:44.375Z"
     },
     {
       "name": "Festivized Killstreak Scotsman's Skullcutter",
@@ -7086,7 +7086,7 @@
       "price": 1.49,
       "displayPrice": "US$ 1.49",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:12:06.956Z",
+      "checkedAtUTC": "2026-12-21T00:57:53.000Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7094,7 +7094,7 @@
         "checkedAtUTC": "2026-10-26T23:28:39.601Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:12:06.956Z"
+      "lastAttemptAtUTC": "2026-12-21T00:57:53.000Z"
     },
     {
       "name": "Festivized Killstreak Family Business",
@@ -7263,10 +7263,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Quickiebomb%20Launcher",
       "status": "priced",
-      "price": 5.38,
-      "displayPrice": "US$ 5.38",
+      "price": 4.0,
+      "displayPrice": "US$ 4.00",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:13:44.443Z",
+      "checkedAtUTC": "2026-12-21T00:59:31.133Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7274,7 +7274,7 @@
         "checkedAtUTC": "2026-10-26T23:29:20.412Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:13:44.443Z"
+      "lastAttemptAtUTC": "2026-12-21T00:59:31.133Z"
     },
     {
       "name": "Festivized Killstreak Powerjack",
@@ -7407,10 +7407,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Huntsman",
       "status": "priced",
-      "price": 2.22,
-      "displayPrice": "US$ 2.22",
+      "price": 2.1,
+      "displayPrice": "US$ 2.10",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:11:02.583Z",
+      "checkedAtUTC": "2026-12-21T00:56:47.723Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7418,7 +7418,7 @@
         "checkedAtUTC": "2026-10-26T23:29:55.727Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:11:02.583Z"
+      "lastAttemptAtUTC": "2026-12-21T00:56:47.723Z"
     },
     {
       "name": "Festivized Killstreak Holy Mackerel",
@@ -7644,7 +7644,7 @@
       "price": 5.12,
       "displayPrice": "US$ 5.12",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:10:51.657Z",
+      "checkedAtUTC": "2026-12-21T00:56:36.799Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7652,7 +7652,7 @@
         "checkedAtUTC": "2026-10-26T23:30:49.705Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:10:51.657Z"
+      "lastAttemptAtUTC": "2026-12-21T00:56:36.799Z"
     },
     {
       "name": "Festivized Killstreak Gloves of Running Urgently",
@@ -7760,7 +7760,7 @@
         "checkedAtUTC": "2026-10-26T23:31:09.632Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:14:26.287Z"
+      "lastAttemptAtUTC": "2026-12-21T01:00:12.759Z"
     },
     {
       "name": "Festivized Killstreak Southern Hospitality",
@@ -7770,7 +7770,7 @@
       "price": 5.12,
       "displayPrice": "US$ 5.12",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:14:36.980Z",
+      "checkedAtUTC": "2026-12-21T01:00:23.413Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7778,7 +7778,7 @@
         "checkedAtUTC": "2026-10-26T23:31:14.066Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:14:36.980Z"
+      "lastAttemptAtUTC": "2026-12-21T01:00:23.413Z"
     },
     {
       "name": "Festivized Killstreak Axtinguisher",
@@ -7814,7 +7814,7 @@
         "checkedAtUTC": "2026-10-26T18:57:03.213Z",
         "status": "unavailable"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:14:05.098Z"
+      "lastAttemptAtUTC": "2026-12-21T00:59:51.540Z"
     },
     {
       "name": "Festivized Killstreak Cleaner's Carbine",
@@ -7860,7 +7860,7 @@
       "price": 2.79,
       "displayPrice": "US$ 2.79",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:13:33.870Z",
+      "checkedAtUTC": "2026-12-21T00:59:20.062Z",
       "previousQuote": {
         "currency": "AUD",
         "price": null,
@@ -7868,7 +7868,7 @@
         "status": "unavailable"
       },
       "lastResult": "priced",
-      "lastAttemptAtUTC": "2026-12-18T23:13:33.870Z"
+      "lastAttemptAtUTC": "2026-12-21T00:59:20.062Z"
     },
     {
       "name": "Festivized Killstreak Winger",
@@ -7896,7 +7896,7 @@
       "price": 8.42,
       "displayPrice": "US$ 8.42",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:12:50.298Z",
+      "checkedAtUTC": "2026-12-21T00:58:36.568Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7904,7 +7904,7 @@
         "checkedAtUTC": "2026-10-26T23:31:31.596Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:12:50.298Z"
+      "lastAttemptAtUTC": "2026-12-21T00:58:36.568Z"
     },
     {
       "name": "Festivized Killstreak Blutsauger",
@@ -7950,7 +7950,7 @@
       "price": 5.84,
       "displayPrice": "US$ 5.84",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:13:01.396Z",
+      "checkedAtUTC": "2026-12-21T00:58:47.643Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -7958,7 +7958,7 @@
         "checkedAtUTC": "2026-10-26T23:31:45.079Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:13:01.396Z"
+      "lastAttemptAtUTC": "2026-12-21T00:58:47.643Z"
     },
     {
       "name": "Festivized Killstreak Enforcer",
@@ -8001,10 +8001,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Vaccinator",
       "status": "priced",
-      "price": 4.08,
-      "displayPrice": "US$ 4.08",
+      "price": 4.03,
+      "displayPrice": "US$ 4.03",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:15:19.864Z",
+      "checkedAtUTC": "2026-12-21T01:01:05.955Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -8012,7 +8012,7 @@
         "checkedAtUTC": "2026-10-26T23:31:54.648Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:15:19.864Z"
+      "lastAttemptAtUTC": "2026-12-21T01:01:05.955Z"
     },
     {
       "name": "Festivized Killstreak Bat Outta Hell",
@@ -8066,7 +8066,7 @@
         "status": "unavailable"
       },
       "lastResult": "no_active_listings",
-      "lastAttemptAtUTC": "2026-12-18T23:11:45.376Z"
+      "lastAttemptAtUTC": "2026-12-21T00:57:31.074Z"
     },
     {
       "name": "Festivized Killstreak Wanga Prick",
@@ -8084,7 +8084,7 @@
         "status": "unavailable"
       },
       "lastResult": "no_active_listings",
-      "lastAttemptAtUTC": "2026-12-18T23:15:30.084Z"
+      "lastAttemptAtUTC": "2026-12-21T01:01:16.787Z"
     },
     {
       "name": "Festivized Killstreak Sandman",
@@ -8102,17 +8102,17 @@
         "status": "unavailable"
       },
       "lastResult": "no_active_listings",
-      "lastAttemptAtUTC": "2026-12-18T23:14:15.629Z"
+      "lastAttemptAtUTC": "2026-12-21T01:00:02.541Z"
     },
     {
       "name": "Festivized Killstreak Unarmed Combat",
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Unarmed%20Combat",
       "status": "priced",
-      "price": 3.11,
-      "displayPrice": "US$ 3.11",
+      "price": 3.17,
+      "displayPrice": "US$ 3.17",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:15:09.089Z",
+      "checkedAtUTC": "2026-12-21T01:00:55.151Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -8120,7 +8120,7 @@
         "checkedAtUTC": "2026-10-26T23:32:07.902Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:15:09.089Z"
+      "lastAttemptAtUTC": "2026-12-21T01:00:55.151Z"
     },
     {
       "name": "Festivized Killstreak Ham Shank",
@@ -8130,7 +8130,7 @@
       "price": 3.0,
       "displayPrice": "US$ 3.00",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:10:40.845Z",
+      "checkedAtUTC": "2026-12-21T00:56:26.635Z",
       "previousQuote": {
         "currency": "AUD",
         "price": null,
@@ -8138,7 +8138,7 @@
         "status": "unavailable"
       },
       "lastResult": "priced",
-      "lastAttemptAtUTC": "2026-12-18T23:10:40.845Z"
+      "lastAttemptAtUTC": "2026-12-21T00:56:26.635Z"
     },
     {
       "name": "Festivized Killstreak Huo-Long Heater",
@@ -8148,7 +8148,7 @@
       "price": 1.85,
       "displayPrice": "US$ 1.85",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:11:12.878Z",
+      "checkedAtUTC": "2026-12-21T00:56:58.706Z",
       "previousQuote": {
         "currency": "AUD",
         "price": null,
@@ -8156,7 +8156,7 @@
         "status": "unavailable"
       },
       "lastResult": "priced",
-      "lastAttemptAtUTC": "2026-12-18T23:11:12.878Z"
+      "lastAttemptAtUTC": "2026-12-21T00:56:58.706Z"
     },
     {
       "name": "Festivized Killstreak Freedom Staff",
@@ -8166,7 +8166,7 @@
       "price": 9.0,
       "displayPrice": "US$ 9.00",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:10:08.393Z",
+      "checkedAtUTC": "2026-12-21T00:55:54.719Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -8174,7 +8174,7 @@
         "checkedAtUTC": "2026-10-26T23:32:12.105Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:10:08.393Z"
+      "lastAttemptAtUTC": "2026-12-21T00:55:54.719Z"
     },
     {
       "name": "Festivized Killstreak Natascha",
@@ -8235,10 +8235,10 @@
       "tier": "regular",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Killstreak%20Maul",
       "status": "priced",
-      "price": 2.64,
-      "displayPrice": "US$ 2.64",
+      "price": 2.53,
+      "displayPrice": "US$ 2.53",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T23:12:39.347Z",
+      "checkedAtUTC": "2026-12-21T00:58:25.742Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -8246,7 +8246,7 @@
         "checkedAtUTC": "2026-10-26T23:32:29.489Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T23:12:39.347Z"
+      "lastAttemptAtUTC": "2026-12-21T00:58:25.742Z"
     },
     {
       "name": "Festivized Specialized Killstreak Conscientious Objector",
@@ -8828,19 +8828,19 @@
       "name": "Festivized Specialized Killstreak Atomizer",
       "tier": "specialized",
       "marketUrl": "https://steamcommunity.com/market/listings/440/Festivized%20Specialized%20Killstreak%20Atomizer",
-      "status": "unavailable",
-      "price": null,
-      "displayPrice": "Awaiting USD check",
-      "source": "awaiting-usd-refresh",
-      "checkedAtUTC": null,
+      "status": "priced",
+      "price": 7.84,
+      "displayPrice": "US$ 7.84",
+      "source": "github-actions-priceoverview",
+      "checkedAtUTC": "2026-12-21T01:01:38.585Z",
       "previousQuote": {
         "currency": "AUD",
         "price": null,
         "checkedAtUTC": "2026-10-26T18:58:07.797Z",
         "status": "unavailable"
       },
-      "lastResult": "no_active_listings",
-      "lastAttemptAtUTC": "2026-12-18T23:15:51.723Z"
+      "lastResult": "priced",
+      "lastAttemptAtUTC": "2026-12-21T01:01:38.585Z"
     },
     {
       "name": "Festivized Specialized Killstreak Bazaar Bargain",
@@ -9163,8 +9163,8 @@
         "checkedAtUTC": "2026-10-26T18:58:42.478Z",
         "status": "unavailable"
       },
-      "lastResult": "priced",
-      "lastAttemptAtUTC": "2026-12-18T23:15:40.537Z"
+      "lastResult": "no_active_listings",
+      "lastAttemptAtUTC": "2026-12-21T01:01:27.801Z"
     },
     {
       "name": "Festivized Specialized Killstreak Minigun",
@@ -9966,7 +9966,7 @@
       "price": 9.98,
       "displayPrice": "US$ 9.98",
       "source": "github-actions-priceoverview",
-      "checkedAtUTC": "2026-12-18T19:54:54.573Z",
+      "checkedAtUTC": "2026-12-21T00:54:08.849Z",
       "lastResult": "priced",
       "previousQuote": {
         "currency": "AUD",
@@ -9974,7 +9974,7 @@
         "checkedAtUTC": "2026-10-26T23:38:05.578Z",
         "status": "priced"
       },
-      "lastAttemptAtUTC": "2026-12-18T19:54:54.573Z"
+      "lastAttemptAtUTC": "2026-12-21T00:54:08.849Z"
     },
     {
       "name": "Festivized Specialized Killstreak Southern Hospitality",
@@ -10463,17 +10463,17 @@
       "lastAttemptAtUTC": "2026-12-20T18:53:26.449Z"
     }
   ],
-  "latestPublishedUTC": "2026-12-20T22:07:03.793Z",
+  "latestPublishedUTC": "2026-12-21T01:01:38.589Z",
   "updaterVersion": "1.3.0",
   "lastRun": {
     "attempted": 60,
-    "updated": 56,
-    "unlisted": 4,
+    "updated": 47,
+    "unlisted": 13,
     "errors": 0,
     "verifiedResponses": 60,
     "reason": "complete",
     "remaining": 0,
-    "completedUTC": "2026-12-20T22:07:03Z",
+    "completedUTC": "2026-12-21T01:01:38Z",
     "nextAttemptAtUTC": null
   },
   "migration": {
